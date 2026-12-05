@@ -1,4 +1,4 @@
-from estrutura_dados.lista_encadeada.node import Node
+from node import Node
 
 class Stack:
     def __init__(self):

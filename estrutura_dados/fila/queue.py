@@ -1,4 +1,4 @@
-from estrutura_dados.lista_encadeada.node import Node
+from node import Node
 
 class Queue:
     def __init__(self):

@@ -1,5 +1,5 @@
-from estrutura_dados.arvore.tree import BinaryTree
-from estrutura_dados.lista_encadeada.node import Node
+from tree import BinaryTree
+from node import Node
 
 def main():
     tree = BinaryTree()
