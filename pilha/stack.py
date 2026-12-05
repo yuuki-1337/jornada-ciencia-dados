@@ -40,6 +40,9 @@ class Stack:
         return self.__repr__()
                 
 
+def main():
+    lista = Stack()
+    lista.push(7)
 
-lista = Stack()
-lista.push(7)
+if __name__ == '__main__':
+    main()
