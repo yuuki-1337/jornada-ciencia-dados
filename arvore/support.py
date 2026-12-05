@@ -1,5 +1,5 @@
 from tree import BinaryTree
-from node import Node
+from lista_encadeada.node import Node
 
 def main():
     tree = BinaryTree()
