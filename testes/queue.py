@@ -1,4 +1,4 @@
-from node import Node
+from lista_encadeada.node import Node
 
 class Queue:
     def __init__(self):
