@@ -1,4 +1,4 @@
-from lista_encadeada.node import Node
+from estrutura_dados.lista_encadeada.node import Node
 
 class LinkedList:
     def __init__(self):
