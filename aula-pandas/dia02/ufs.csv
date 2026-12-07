@@ -1,0 +1,75 @@
+Reg.;UF;Nome;Sigla;Orçamento;Discentes de graduação;Discentes de pós-graduação;Fundação
+CO;Distrito Federal;Universidade de Brasília;UnB;2 018 039 016,00[1];40.662[2];;1962
+CO;Mato Grosso do Sul;Universidade Federal da Grande Dourados;UFGD;304 774 238,00[3];8.000;;2005
+CO;Goiás;Universidade Federal de Goiás;UFG;1 315 382 264,00[4];25.846 (2011)[5];;1960
+CO;Mato Grosso;Universidade Federal de Mato Grosso;UFMT;891 770 605,00[6];22.160 (2008);;1970
+CO;Mato Grosso do Sul;Universidade Federal de Mato Grosso do Sul;UFMS;952 817 324,00[7];13.420;;1979
+CO;Goiás;Universidade Federal de Catalão;UFCAT;;3659;833;2018
+CO;Goiás;Universidade Federal de Jataí;UFJ;;4.000;;2018
+CO;Mato Grosso;Universidade Federal de Rondonópolis;UFR;;5.082;;2018
+NE;Bahia;Universidade Federal da Bahia;UFBA;1 809 116 716,00[8];27.549;;1946
+NE;Bahia;Universidade Federal do Sul da Bahia;UFSB;118 058 478,00[9];1.000[10];;2013[11]
+NE;Bahia;Universidade Federal do Recôncavo da Bahia;UFRB;330 709 054,00[12];8.514 (2012);;2005[13]
+NE;Ceará (sede)  Bahia;Universidade Federal da Lusofonia Afro-Brasileira;UNILAB;157 837 040,00[14];4.166;;2010
+NE;Paraíba;Universidade Federal da Paraíba;UFPB;2 042 784 745,00[15];22.238;;1955
+NE;Ceará;Universidade Federal do Cariri;UFCA;161 035 126,00[16];3.618;;2013
+NE;Alagoas;Universidade Federal de Alagoas;UFAL;1 061 982 413,00[17];28.471 (2010);;1961
+NE;Paraíba;Universidade Federal de Campina Grande;UFCG;812 954 185,00[18];17.800[19];;2002
+NE;Pernambuco;Universidade Federal de Pernambuco;UFPE;1 956 390 635,00[20];31.424;;1946
+NE;Sergipe;Universidade Federal de Sergipe;UFS;843 441 026,00[21];30.000;;1968[22]
+NE;Ceará;Universidade Federal do Ceará;UFC;1 735 754 761,00[23];42.443 (2012);;1954
+NE;Maranhão;Universidade Federal do Maranhão;UFMA;542 753 137,13[24];26.500;;1966
+NE;Bahia;Universidade Federal do Oeste da Bahia;UFOB;117 837 660,00[25];;;2013
+NE;Piauí;Universidade Federal do Piauí;UFPI;826 255 190,00[26];15.930;;1968
+NE;Rio Grande do Norte;Universidade Federal do Rio Grande do Norte;UFRN;1 849 902 505,00[27];36.000;;1958
+NE;Pernambuco (sede)  Bahia  Piauí;Universidade Federal do Vale do São Francisco;UNIVASF;209 932 145,00[28];4.720;;2002
+NE;Pernambuco;Universidade Federal Rural de Pernambuco;UFRPE;649 073 904,00[29];12.476 (2016)[30].;;1947
+NE;Rio Grande do Norte;Universidade Federal Rural do Semi-Árido;UFERSA;312 834 253,00[31];8.267 (2016);;1968
+N;Rondônia;Universidade Federal de Rondônia;UNIR;333 936 414,00[32];7.614 (2010)[33];;1982
+N;Roraima;Universidade Federal de Roraima;UFRR;265 313 841,00[34];4.800;;1989
+N;Acre;Universidade Federal do Acre;UFAC;389 872 403,00[35];;;1970
+N;Amapá;Universidade Federal do Amapá;UNIFAP;239 074 871,00[36];;;1990
+N;Amapá;Universidade Federal da Fronteira Norte;UFFN;;;;2026
+N;Amazonas;Universidade Federal do Amazonas;UFAM;857 476 497,00[37];30.000;;1909 [38]
+N;Pará;Universidade Federal do Oeste do Pará;UFOPA;213 095 838,00[39];5.000;;2009
+N;Pará;Universidade Federal do Pará;UFPA;1 594 994 460,00[40];40.000;;1957
+N;Tocantins;Universidade Federal do Tocantins;UFT;311 895 313,00[41];10.000;;2000
+N;Pará;Universidade Federal Rural da Amazônia;UFRA;269 093 240,00[42];11.000 (2020);;2002
+N;Pará;Universidade Federal do Sul e Sudeste do Pará;UNIFESSPA;148 183 939,00[43];10.070;;1971
+SE;Minas Gerais;Universidade Federal de Alfenas;UNIFAL-MG;266 801 634,00[44];6.890;;1914
+SE;Minas Gerais;Universidade Federal de Itajubá;UNIFEI;257 623 637,00[45];6.333 [46];;1913 [47]
+SE;Minas Gerais;Universidade Federal de Juiz de Fora;UFJF;1 053 501 461,00[48];18.868;;1960
+SE;Minas Gerais;Universidade Federal de Lavras;UFLA;420 763 977,00[49];16.581;;1994
+SE;Minas Gerais;Universidade Federal de Minas Gerais;UFMG;2 460 571 082,00[50];49.959;;1927
+SE;Minas Gerais;Universidade Federal de Ouro Preto;UFOP;486 463 437,00[51];18.174;;1969
+SE;São Paulo;Universidade Federal de São Carlos;UFSCar;708 343 781,00[52];24.825 (2016);;1968
+SE;Minas Gerais;Universidade Federal de São João del-Rei;UFSJ;364 494 645,00[53];13.979;;1953
+SE;São Paulo;Universidade Federal de São Paulo;UNIFESP;1 482 828 727,00[54];18.143;;1994
+SE;Minas Gerais;Universidade Federal de Uberlândia;UFU;1 476 633 594,00[55];22.453;;1957
+SE;Minas Gerais;Universidade Federal de Viçosa;UFV;981 487 813,00[56];20.970;;1969
+SE;São Paulo;Universidade Federal do ABC;UFABC;336 368 999,00[57];16.450 (2017);;2005
+SE;Espírito Santo;Universidade Federal do Espírito Santo;UFES;1 124 762 385,00[58];18.590;;1954
+SE;Rio de Janeiro;Universidade Federal do Estado do Rio de Janeiro;UNIRIO;652 178 325,00[59];;;1979
+SE;Rio de Janeiro;Universidade Federal do Rio de Janeiro;UFRJ;3 967 768 338,00[60];39.000 (2015);;1920
+SE;Minas Gerais;Universidade Federal do Triângulo Mineiro;UFTM;538 486 293,00[61];5.752;;1953
+SE;Minas Gerais;Universidade Federal dos Vales do Jequitinhonha e Mucuri;UFVJM;312 801 589,00[62];8.000;;1953
+SE;Rio de Janeiro;Universidade Federal Fluminense;UFF;2 371 921 556,00[63];66.654 (2025)[64];;1960
+SE;Rio de Janeiro;Universidade Federal Rural do Rio de Janeiro;UFRRJ;719 829 081,00[65];24.000;2.011;1943
+SE;Minas Gerais;Universidade Federal de Ciência e Inovação de Minas Gerais;UFCIMG;;14.755;;1910
+SE;Rio de Janeiro;Universidade Federal de Ciência e Inovação do Rio de Janeiro;UFCIRJ;;17 285;;1917
+S;Paraná;Universidade Tecnológica Federal do Paraná;UTFPR;1 110 619 378,00[66];31.013;;1909
+S;Santa Catarina (sede)  Paraná  Rio Grande do Sul;Universidade Federal da Fronteira Sul;UFFS;291 339 511,00[67];7.723 (2018)[68];;2009
+S;Paraná;Universidade Federal da Integração Latino-Americana;UNILA;181 751 378,00[69];3.887[70];;2010
+S;Rio Grande do Sul;Universidade Federal de Ciências da Saúde de Porto Alegre;UFCSPA;158 833 562,00[71];;;1953
+S;Rio Grande do Sul;Universidade Federal de Pelotas;UFPel;869 118 172,00[72];22.500;;1969
+S;Santa Catarina;Universidade Federal de Santa Catarina;UFSC;1 895 955 215,00[73];26.160 (2022)[74];10.343 (2022)[74];1956
+S;Rio Grande do Sul;Universidade Federal de Santa Maria;UFSM;1 509 293 000,00[75];28.170;;1960
+S;Rio Grande do Sul;Universidade Federal do Pampa;UNIPAMPA;359 474 654,00[76];9.435 (2016)[77];;2008
+S;Paraná;Universidade Federal do Paraná;UFPR;1 913 243 498,00[78];29.853 [79];;1912
+S;Rio Grande do Sul;Universidade Federal do Rio Grande;FURG;606 680 454,00[80];11.416 (2012)[81];;1969
+S;Rio Grande do Sul;Universidade Federal do Rio Grande do Sul;UFRGS;2 090 758 721,00[82];26.584 [83];12.682 [83];1895 [84]
+NE;Pernambuco;Universidade Federal do Agreste de Pernambuco;UFAPE;;-;;2018[85]
+NE;Piauí;Universidade Federal do Delta do Parnaíba;UFDPar;;-;;2018[85]
+N;Tocantins;Universidade Federal do Norte do Tocantins;UFNT;;;;2019
+CO;Distrito Federal (sede);Universidade Federal Indígena;Unind;;-;;2026[86]
+CO;Distrito Federal (sede);Universidade Federal do Esporte;UFEsporte;;-;;2026[87]
