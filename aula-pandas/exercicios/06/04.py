@@ -33,6 +33,7 @@ cliente_transacao_produto[['IdTransacao', 'IdCliente', 'IdProduto']]
 
 # %%
 df_full = cliente_transacao_produto.merge(produtos, on=['IdProduto'])
+df_full.head()
 # %%
 df_full = df_full[df_full["DescNomeProduto"]=="Presença Streak"]
 df_full
@@ -42,6 +43,7 @@ df_full.groupby(by=["IdCliente"])["IdTransacao"].count().sort_values(ascending=F
 # %%
 
 produtos = produtos[produtos['DescNomeProduto']=="Presença Streak"]
+produtos
 
 # %%
 (transacoes.merge(transacao_produto, on="IdTransacao", how="left", )

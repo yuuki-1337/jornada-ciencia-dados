@@ -22,7 +22,7 @@ dfs[-5]
 
 # %%
 
-df_full = pd.concat(dfs, axis=1).reset_index().sort_values(["período", "nome"])
+df_full = pd.concat(dfs, axis=1).sort_values(["período", "nome"]).reset_index()
 df_full.head()
 # %%
 df_full.to_csv("homicidios_consolidado.csv", index=False, sep=';')

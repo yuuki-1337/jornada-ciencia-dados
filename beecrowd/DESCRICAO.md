@@ -4,7 +4,7 @@ Aqui é onde vou colocar exercícios que eu realizei no beecrowd, desde os mais 
 
 # Interpretação do nome dos arquivos
 
-Exemplo de arquivo -> "gra-1085-8.py"
+Exemplo de arquivo -> "gra-1085-08.py"
 
 1 - As 3 primeiras letras, ou seja, "gra" representam o tipo de exercício que se situa, neste exemplo trata-se do tipo Grafos no beecrowd, e assim por diante.
 
