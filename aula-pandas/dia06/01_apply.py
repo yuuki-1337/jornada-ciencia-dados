@@ -19,4 +19,8 @@ df.head()
 
 # %%
 
-df = df['idCliente'].apply(get_last_id)
+df["idCliente"] = df['idCliente'].apply(get_last_id)
+
+# %%
+df.head()
+# %%
